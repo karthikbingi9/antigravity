@@ -1,0 +1,25 @@
+{
+  "runs": [
+    {
+      "seconds": 0.02589018699995904,
+      "characters": 12000,
+      "scanned_bytes": 139185,
+      "cache_hits": 48,
+      "files": 67,
+      "token_usage": null,
+      "method": "lexical chunks; character budget, not measured tokens"
+    },
+    {
+      "seconds": 0.010975610000059532,
+      "characters": 12000,
+      "scanned_bytes": 139185,
+      "cache_hits": 67,
+      "files": 67,
+      "token_usage": null,
+      "method": "lexical chunks; character budget, not measured tokens"
+    }
+  ],
+  "model_calls": 0,
+  "measured_token_savings": null,
+  "note": "Cold/warm filesystem state is uncontrolled. Do not infer model quality or token savings."
+}

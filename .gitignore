@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.agkit/
+.env
+.env.*
+!.env.example
+build/
+dist/
+*.egg-info/
+agkit-dashboard.html

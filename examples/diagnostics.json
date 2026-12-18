@@ -1,0 +1,29 @@
+{
+  "steps": [
+    {
+      "id": "doctor",
+      "command": [
+        "python",
+        "-m",
+        "agkit",
+        "doctor"
+      ],
+      "idempotent": true,
+      "timeout": 30
+    },
+    {
+      "id": "validate",
+      "command": [
+        "python",
+        "-m",
+        "agkit",
+        "validate"
+      ],
+      "depends_on": [
+        "doctor"
+      ],
+      "idempotent": true,
+      "timeout": 30
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "daily-diagnostics",
+  "kind": "daily",
+  "timezone": "Asia/Kolkata",
+  "times": [
+    "02:00",
+    "05:00",
+    "07:00"
+  ],
+  "grace_minutes": 30,
+  "workflow": {
+    "steps": [
+      {
+        "id": "doctor",
+        "command": [
+          "python",
+          "-m",
+          "agkit",
+          "doctor"
+        ],
+        "idempotent": true,
+        "timeout": 30
+      },
+      {
+        "id": "validate",
+        "command": [
+          "python",
+          "-m",
+          "agkit",
+          "validate"
+        ],
+        "depends_on": [
+          "doctor"
+        ],
+        "idempotent": true,
+        "timeout": 30
+      }
+    ]
+  }
+}

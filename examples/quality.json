@@ -1,0 +1,32 @@
+{
+  "steps": [
+    {
+      "id": "tests",
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "idempotent": true,
+      "timeout": 120
+    },
+    {
+      "id": "assets",
+      "command": [
+        "python",
+        "-m",
+        "agkit",
+        "validate"
+      ],
+      "depends_on": [
+        "tests"
+      ],
+      "idempotent": true,
+      "timeout": 30
+    }
+  ]
+}

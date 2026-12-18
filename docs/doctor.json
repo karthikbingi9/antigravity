@@ -1,0 +1,22 @@
+{
+  "python": "3.12.16",
+  "python_supported": true,
+  "project": "/workspace/scratch/0e5665f19d04/antigravity",
+  "assets": {
+    "ok": true,
+    "skills": 16,
+    "errors": []
+  },
+  "tools": {
+    "git": "/usr/local/bin/git",
+    "agy": null,
+    "antigravity": null,
+    "gemini": null,
+    "ollama": null,
+    "docker": null,
+    "node": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+    "npx": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/npx"
+  },
+  "antigravity_detected_on_path": false,
+  "note": "GUI-only installations may not appear on PATH. Live host compatibility is not inferred."
+}

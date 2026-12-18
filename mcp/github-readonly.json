@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "github-readonly": {
+      "command": "github-mcp-server",
+      "args": [
+        "stdio",
+        "--read-only",
+        "--toolsets",
+        "repos,issues,pull_requests"
+      ],
+      "disabled": true,
+      "timeoutSeconds": 60
+    }
+  }
+}

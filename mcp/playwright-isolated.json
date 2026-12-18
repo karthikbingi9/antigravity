@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "playwright-isolated": {
+      "command": "playwright-mcp",
+      "args": [
+        "--isolated",
+        "--headless"
+      ],
+      "disabled": true,
+      "timeoutSeconds": 60
+    }
+  }
+}

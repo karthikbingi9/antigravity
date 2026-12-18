@@ -1,0 +1,33 @@
+{
+  "steps": [
+    {
+      "id": "context",
+      "command": [
+        "python",
+        "-m",
+        "agkit",
+        "optimize",
+        "workflow recovery",
+        "--budget",
+        "8000"
+      ],
+      "idempotent": true
+    },
+    {
+      "id": "dashboard",
+      "command": [
+        "python",
+        "-m",
+        "agkit",
+        "dashboard"
+      ],
+      "depends_on": [
+        "context"
+      ],
+      "outputs": [
+        "agkit-dashboard.html"
+      ],
+      "idempotent": true
+    }
+  ]
+}

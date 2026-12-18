@@ -1,0 +1,27 @@
+{
+  "models": [
+    {
+      "provider": "ollama",
+      "name": "set-installed-model-name",
+      "enabled": false,
+      "max_context_chars": 16000,
+      "tasks": [
+        "simple"
+      ],
+      "priority": 0,
+      "cost_rank": 0
+    },
+    {
+      "provider": "gemini-cli",
+      "name": "set-available-model-name",
+      "enabled": false,
+      "max_context_chars": 64000,
+      "tasks": [
+        "simple",
+        "complex"
+      ],
+      "priority": 10,
+      "cost_rank": 1
+    }
+  ]
+}
